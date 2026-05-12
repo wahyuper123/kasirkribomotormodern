@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KRIBO MOTOR POS</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="login-body">
+
+<div class="login-box">
+
+  <div class="logo-circle">
+    <i class="fa-solid fa-motorcycle"></i>
+  </div>
+
+  <h1>KRIBO MOTOR</h1>
+
+  <p>Sistem Kasir Modern</p>
+
+  <input type="text" id="username" placeholder="Username">
+
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="login()">
+    MASUK
+  </button>
+
+</div>
+
+<script>
+
+function login(){
+
+  const user =
+  document.getElementById('username').value;
+
+  const pass =
+  document.getElementById('password').value;
+
+  if(user == 'admin' && pass == '12345'){
+
+    location.href = 'kasir.html';
+
+  }else{
+
+    alert('Username / Password Salah');
+  }
+}
+
+</script>
+
+</body>
+</html>

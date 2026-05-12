@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Laporan</title>
+
+  <link rel="stylesheet"
+  href="style.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="sidebar">
+
+  <div class="logo">
+
+    <div class="logo-box">
+      <i class="fa-solid fa-motorcycle"></i>
+    </div>
+
+    <h1>KRIBO<span>MOTOR</span></h1>
+
+  </div>
+
+  <div class="menu">
+
+    <a href="kasir.html">
+      <i class="fa-solid fa-cart-shopping"></i>
+      Kasir
+    </a>
+
+    <a href="produk.html">
+      <i class="fa-solid fa-box"></i>
+      Produk
+    </a>
+
+    <a href="laporan.html"
+    class="active">
+      <i class="fa-solid fa-chart-line"></i>
+      Laporan
+    </a>
+
+  </div>
+
+</div>
+
+<div class="main">
+
+  <div class="topbar">
+
+    <h1>Laporan Penjualan</h1>
+
+    <button onclick="hapusLaporan()">
+      HAPUS LAPORAN
+    </button>
+
+  </div>
+
+  <div class="report-grid">
+
+    <div class="report-card">
+
+      <h3>Total Penjualan</h3>
+
+      <h1 id="totalSales">
+        Rp 0
+      </h1>
+
+    </div>
+
+    <div class="report-card">
+
+      <h3>Total Profit</h3>
+
+      <h1 id="totalProfit">
+        Rp 0
+      </h1>
+
+    </div>
+
+    <div class="report-card">
+
+      <h3>Total Transaksi</h3>
+
+      <h1 id="totalTransaction">
+        0
+      </h1>
+
+    </div>
+
+  </div>
+
+  <div class="chart-box">
+
+    <canvas id="salesChart"></canvas>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
